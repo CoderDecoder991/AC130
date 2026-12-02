@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AndroidBuildSettings>
+  <KeystorePath></KeystorePath>
+  <KeystorePassword></KeystorePassword>
+  <KeyaliasName></KeyaliasName>
+  <KeyaliasPassword></KeyaliasPassword>
+  <ApplicationId>com.ac130.gunship</ApplicationId>
+  <VersionCode>1</VersionCode>
+  <VersionName>1.0</VersionName>
+  <TargetArchitectures>Arm64, Armv7</TargetArchitectures>
+  <CompressionType>Gzip</CompressionType>
+  <EnableSymbolsLevel>None</EnableSymbolsLevel>
+  <StrippingLevel>None</StrippingLevel>
+  <CustomRootPath></CustomRootPath>
+  <TargetSdkVersion>33</TargetSdkVersion>
+  <MinSdkVersion>21</MinSdkVersion>
+  <PackageName>com.ac130.gunship</PackageName>
+</AndroidBuildSettings>

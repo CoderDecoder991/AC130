@@ -1,0 +1,44 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bo]ld/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studio
+/[Aa]ssets/*/Editor/*.csproj
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.temp
+*.cab
+*.pdb
+*.mdb
+*.asmdef
+*.ashx
+*.asmx
+*.assets
+*.meta
+
+# Unity Analytics
+/[Uu]nitlyTools/
+
+# Crashpad
+/[Cc]rashpad/
+
+# Unity Cloud Build
+/.cloudbuild/
+
+# OS
+.DS_Store
+Desktop.ini
+
+# Unity Asset Server
+[Hh]eavyBuckets/
